@@ -1,0 +1,56 @@
+{
+  "lines": 2518,
+  "accepted_deliveries": 2484,
+  "unique_processed_messages": 2421,
+  "companies": 2000,
+  "struck_off": 8,
+  "pending_embeddings": 39,
+  "rejections_per_replay": 34,
+  "rejection_reasons": {
+    "updatedAt must be ISO datetime or Unix milliseconds": 7,
+    "Unterminated string starting at: line 1 column 132 (char 131)": 5,
+    "upsert requires data": 9,
+    "1 validation error for Event": 7,
+    "payload must be an object": 6
+  },
+  "duplicate_replay_unchanged": true,
+  "backend": "hash",
+  "total_seconds": 14.89,
+  "warm_api_p50_ms": 4.22,
+  "warm_api_p95_ms": 11.52,
+  "latency_scope": "100 sequential in-process ASGI requests; real local Docker Postgres; no HTTP transport",
+  "example_response": {
+    "registrationNumber": "SYN-001550",
+    "model": "hash-blake2b-word-v1:384",
+    "companies": [
+      {
+        "registrationNumber": "SYN-000539",
+        "companyName": "Seri Sejahtera Food Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Johor",
+        "similarity": 1.0
+      },
+      {
+        "registrationNumber": "SYN-000271",
+        "companyName": "Unity Gemilang Kopi Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Pulau Pinang",
+        "similarity": 0.7559288965442451
+      },
+      {
+        "registrationNumber": "SYN-000344",
+        "companyName": "Harmoni Maju Kopi Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Kedah",
+        "similarity": 0.7559288965442451
+      },
+      {
+        "registrationNumber": "SYN-000463",
+        "companyName": "Sinar Unity Kopi PLT",
+        "industry": "Food & Beverage",
+        "state": "Kuala Lumpur",
+        "similarity": 0.7559288965442451
+      }
+    ]
+  }
+}

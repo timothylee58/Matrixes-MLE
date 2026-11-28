@@ -1,0 +1,48 @@
+{
+  "counts": [
+    {
+      "embedding_model": "hash-blake2b-word-v1:384",
+      "rows": 39,
+      "embedded": 0
+    },
+    {
+      "embedding_model": "BAAI/bge-small-en-v1.5:384",
+      "rows": 1961,
+      "embedded": 1961
+    }
+  ],
+  "example_response": {
+    "registrationNumber": "SYN-001550",
+    "model": "BAAI/bge-small-en-v1.5:384",
+    "companies": [
+      {
+        "registrationNumber": "SYN-000539",
+        "companyName": "Seri Sejahtera Food Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Johor",
+        "similarity": 1.0
+      },
+      {
+        "registrationNumber": "SYN-000263",
+        "companyName": "Gemilang Delima Food Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Johor",
+        "similarity": 0.8335587034689997
+      },
+      {
+        "registrationNumber": "SYN-001650",
+        "companyName": "Everbright Pacific Food Sdn. Bhd.",
+        "industry": "Food & Beverage",
+        "state": "Kuala Lumpur",
+        "similarity": 0.8335587034689997
+      },
+      {
+        "registrationNumber": "SYN-000700",
+        "companyName": "Teguh Mega Logistik Trading",
+        "industry": "Logistics",
+        "state": "Selangor",
+        "similarity": 0.8299807062750878
+      }
+    ]
+  }
+}
